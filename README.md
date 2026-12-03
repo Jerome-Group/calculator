@@ -25,6 +25,8 @@ Development, tests and builds prepare the engine first. Runtime files come from 
 
 The local preview provides a synthetic sign-in only on loopback. Production identity comes from Sites' authenticated request headers. `.openai/hosting.json` binds this checkout to its Site; keep the logical D1 binding `DB`. Fresh registration creates a new account-scoped database: moving source does not transfer records from the old Site.
 
+Read [Runtime and state ownership](docs/runtime-and-state.md) before changing authentication, saves, computation or offline preparation.
+
 ## Verification
 
 Start with [the verification command index](docs/verification.md) and [versioned coverage map](docs/verification-map.json). Local and required CI checks share these entrypoints:
